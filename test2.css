@@ -1,0 +1,45 @@
+#header{
+    background-color: #d7dd80; 
+    width: 700px;
+    height: 100px;
+}
+
+.title{
+    position: absolute;
+    top: 10px;
+    bottom: 10px;
+    left: 280px;
+}
+
+#sidebar{
+    width: 200px;
+    height: 400px;
+    background-color: aqua;
+    float: left;
+}
+
+#main{
+    width: 500px;
+    height: 400px;
+    background-color: rgb(70, 134, 70);
+    float: left;
+}
+
+#table{
+    position: absolute;
+    margin: 30px;
+    top: 130px;
+    left: 200px;
+}
+
+#footer{
+    width: 700px;
+    height: 500px;
+    background-color: rgb(119, 133, 197);
+}
+
+#submit{
+    position: absolute;
+    top: 450px;
+    left: 650px;
+}
